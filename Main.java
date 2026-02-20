@@ -108,4 +108,8 @@ public class Main {
 
 // primeiro:
 // git init
-// git add. 
+// git add . 
+// git commit -m "Primeiro commit"  # cria o commit
+// git remote add origin https://github.com/caua2255/estudos.git
+// git push -u origin main
+/ git diff
